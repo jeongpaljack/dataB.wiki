@@ -1,1 +1,1 @@
-Welcome to the dataB wiki!
+[[2차시]] 이동하기
